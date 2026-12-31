@@ -2,3 +2,19 @@ minimumReleaseAge: 20160 # 2 weeks
 allowBuilds:
   puppeteer: false
 trustPolicy: no-downgrade
+overrides:
+  reveal-md>express: ^4.21.2
+  reveal-md>glob: ^15.0.20
+  reveal-md>lodash: ^4.18.0
+  reveal-md>mermaid: ^11.16.1
+  reveal-md>puppeteer: 25.10.0
+  mermaid>katex: ^0.18.2
+  chromium-bidi>zod: ^4.6.6
+  ws@7: 7.5.16
+  ws@8: 8.23.4
+minimumReleaseAgeExclude:
+  - glob@15.0.20
+  - minimatch@11.0.31
+  - '@isaacs/nonrecursive-glob-match@1.1.14'
+  - ws@7.5.16 || 8.23.4
+  - path-scurry@4.1.8
