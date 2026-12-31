@@ -4,7 +4,7 @@
 
 ## How to use
 
-実行には node.js のインストールが事前に必要です.
+実行には Node.js 22.12.0 以上が必要です.
 
 リポジトリの clone 後, 初回だけ以下を実行して reveal.js, reveal-md をセットアップします.
 
